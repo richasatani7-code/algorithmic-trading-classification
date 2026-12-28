@@ -23,6 +23,6 @@ Financial market data is noisy and non-linear, making stable neural network trai
 2. Run all cells sequentially to preprocess the financial indicators, train the model, and inspect performance curves.
 
 ## Author
-**Priya Italiya**  
-- GitHub:  
+**Richa Satani**  
+- GitHub: https://github.com/richasatani7-code
 - LinkedIn: www.linkedin.com/in/richa-satani-441387415
